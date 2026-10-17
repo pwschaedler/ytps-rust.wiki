@@ -20,8 +20,24 @@ The CLI will offer the following functionality.
   * Filter videos
   * Sort videos
 
+## Example Usage
+
+```sh
+# Login using credentials
+ytps login <client-secret.json>
+
+# Refresh cached list of videos
+ytps refresh
+
+# Search for videos with "programming" in the title, sort by title
+ytps list --sort title --title "programming"
+
+# Search for videos that mention "nature" in title, description, etc., sort by video length, descending
+ytps list --query "nature" --sort length --descending
+```
+
 # Modules
 
 * YouTube login
 * Reading playlist data from YouTube API
-* Filtering and sorting results
+* List videos in playlist, with filtering and sorting
