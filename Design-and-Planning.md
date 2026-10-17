@@ -26,14 +26,18 @@ The CLI will offer the following functionality.
 # Login using credentials
 ytps login <client-secret.json>
 
+# List playlists associated with the logged in account
+ytps playlists
+
 # Refresh cached list of videos
-ytps refresh
+ytps refresh <playlist>
 
 # Search for videos with "programming" in the title, sort by title
-ytps list --sort title --title "programming"
+# If no playlist is provided, use the last provided playlist
+ytps list [playlist] --sort title --title "programming"
 
 # Search for videos that mention "nature" in title, description, etc., sort by video length, descending
-ytps list --query "nature" --sort length --descending
+ytps list [playlist] --query "nature" --sort length --descending
 ```
 
 # Modules
